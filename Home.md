@@ -5,13 +5,14 @@
 ## 学习主题
 
 - [OpenClaw 学习笔记](OpenClaw)
+- [OpenClaw 核心组件](OpenClaw-Core-Components)
+- [OpenClaw 请求流](OpenClaw-Request-Flow)
 
 ## 阅读建议
 
 如果你是第一次看，建议顺序：
 
-1. OpenClaw 是什么
-2. OpenClaw 总体架构图
-3. 请求流图
-4. 核心分层
-5. 再继续深入 Gateway / Session / Skills / Tools
+1. OpenClaw 学习笔记
+2. OpenClaw 核心组件
+3. OpenClaw 请求流
+4. 再继续深入 Gateway / Session / Skills / Tools / Memory
