@@ -7,6 +7,7 @@
 - [OpenClaw 学习笔记](OpenClaw)
 - [OpenClaw 核心组件](OpenClaw-Core-Components)
 - [OpenClaw 请求流](OpenClaw-Request-Flow)
+- [Clio Mentor 学习流程](Clio-Mentor-Study-Flow)
 
 ## 阅读建议
 
