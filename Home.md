@@ -14,6 +14,7 @@
 - [OpenClaw 权限与安全边界](OpenClaw-Safety-Boundaries)
 - [OpenClaw 全链路串联视角](OpenClaw-End-to-End-View)
 - [OpenClaw 部署与排障视角](OpenClaw-Deployment-and-Troubleshooting)
+- [OpenClaw 全局复盘与知识压缩](OpenClaw-Final-Review)
 - [Clio Mentor 学习流程](Clio-Mentor-Study-Flow)
 
 ## 阅读建议
@@ -29,3 +30,4 @@
 7. OpenClaw 权限与安全边界
 8. OpenClaw 全链路串联视角
 9. OpenClaw 部署与排障视角
+10. OpenClaw 全局复盘与知识压缩
