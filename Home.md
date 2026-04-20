@@ -9,6 +9,7 @@
 - [OpenClaw 请求流](OpenClaw-Request-Flow)
 - [OpenClaw Memory、Subagent 与 ACP](OpenClaw-Memory-Subagent-ACP)
 - [OpenClaw 工具系统](OpenClaw-Tools)
+- [OpenClaw Skill 触发与生效机制](OpenClaw-Skill-Triggering)
 - [Clio Mentor 学习流程](Clio-Mentor-Study-Flow)
 
 ## 阅读建议
