@@ -4,6 +4,7 @@
 
 ## 学习主题
 
+- [OpenClaw 学习大纲](OpenClaw-Outline)
 - [OpenClaw 学习笔记](OpenClaw)
 - [OpenClaw 核心组件](OpenClaw-Core-Components)
 - [OpenClaw 请求流](OpenClaw-Request-Flow)
