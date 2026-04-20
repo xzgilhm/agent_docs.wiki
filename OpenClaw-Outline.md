@@ -4,7 +4,7 @@
 
 ## 学习进度
 
-当前进度：**8 / 10**
+当前进度：**9 / 10**
 
 已完成：
 1. [OpenClaw 学习笔记](OpenClaw)
@@ -15,9 +15,9 @@
 6. [OpenClaw Skill 触发与生效机制](OpenClaw-Skill-Triggering)
 7. [OpenClaw 权限与安全边界](OpenClaw-Safety-Boundaries)
 8. [OpenClaw 全链路串联视角](OpenClaw-End-to-End-View)
+9. [OpenClaw 部署与排障视角](OpenClaw-Deployment-and-Troubleshooting)
 
 待学习：
-9. OpenClaw 部署与排障视角
 10. OpenClaw 全局复盘与知识压缩
 
 ## 建议节奏
