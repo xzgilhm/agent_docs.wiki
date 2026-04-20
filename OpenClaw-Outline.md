@@ -4,7 +4,7 @@
 
 ## 学习进度
 
-当前进度：**6 / 10**
+当前进度：**8 / 10**
 
 已完成：
 1. [OpenClaw 学习笔记](OpenClaw)
@@ -13,10 +13,10 @@
 4. [OpenClaw Memory、Subagent 与 ACP](OpenClaw-Memory-Subagent-ACP)
 5. [OpenClaw 工具系统](OpenClaw-Tools)
 6. [OpenClaw Skill 触发与生效机制](OpenClaw-Skill-Triggering)
+7. [OpenClaw 权限与安全边界](OpenClaw-Safety-Boundaries)
+8. [OpenClaw 全链路串联视角](OpenClaw-End-to-End-View)
 
 待学习：
-7. OpenClaw 权限与安全边界
-8. OpenClaw Gateway / Session / Skill / Tool 串联视角
 9. OpenClaw 部署与排障视角
 10. OpenClaw 全局复盘与知识压缩
 

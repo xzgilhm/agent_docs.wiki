@@ -11,6 +11,8 @@
 - [OpenClaw Memory、Subagent 与 ACP](OpenClaw-Memory-Subagent-ACP)
 - [OpenClaw 工具系统](OpenClaw-Tools)
 - [OpenClaw Skill 触发与生效机制](OpenClaw-Skill-Triggering)
+- [OpenClaw 权限与安全边界](OpenClaw-Safety-Boundaries)
+- [OpenClaw 全链路串联视角](OpenClaw-End-to-End-View)
 - [Clio Mentor 学习流程](Clio-Mentor-Study-Flow)
 
 ## 阅读建议
@@ -20,4 +22,8 @@
 1. OpenClaw 学习笔记
 2. OpenClaw 核心组件
 3. OpenClaw 请求流
-4. 再继续深入 Gateway / Session / Skills / Tools / Memory
+4. OpenClaw Memory、Subagent 与 ACP
+5. OpenClaw 工具系统
+6. OpenClaw Skill 触发与生效机制
+7. OpenClaw 权限与安全边界
+8. OpenClaw 全链路串联视角
